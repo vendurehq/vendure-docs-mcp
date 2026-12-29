@@ -1,0 +1,23 @@
+{
+  "name": "vendure-docs",
+  "version": "1.0.0",
+  "description": "Search and read the Vendure documentation from your coding agent, so it builds against the current framework APIs and conventions.",
+  "author": {
+    "name": "Vendure"
+  },
+  "homepage": "https://docs.vendure.io",
+  "repository": "https://github.com/vendurehq/vendure-docs-mcp",
+  "license": "MIT",
+  "keywords": [
+    "vendure",
+    "documentation",
+    "mcp",
+    "ecommerce",
+    "headless-commerce",
+    "b2b",
+    "typescript",
+    "nestjs",
+    "graphql"
+  ],
+  "logo": "assets/logo.svg"
+}
